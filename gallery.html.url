@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя Сторінка</title>
+    <a href="gallery.html"></a>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            margin: 0; 
+        }
+
+        header, footer {
+            background-color: lightyellow;
+            color: black;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: lightyellow;
+            border-bottom: 2px solid orange; 
+            min-height: 50px;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            overflow: hidden; 
+        }
+
+        nav li {
+            float: left;
+            width: 100px;
+        }
+
+        nav a {
+            display: block;
+            line-height: 4em;
+            color: lightblue;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        nav li a:hover {
+            color: black;
+            background-color: lightblue;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center; 
+            gap: 20px;                
+            padding: 40px 20px;
+            flex: 1;
+        }
+        .box {
+            border: blue;
+            flex: 1;                  
+            max-width: 450px; 
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1, h3 {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Галерея</h1>
+        <p></p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html.url">Головна</a></li>
+            <li><a href="about.html.url">Про нас</a></li>
+            <li><a href="gallery.html.url">Галерея</a></li>
+            <li><a href="contacts.html.url">Контакти</a></li>
+        </ul>
+        </nav> 
+    <header>
+        <h1>Моя Галерея Улюблених Книг </h1>
+
+        <p>Тут зібрані книги, які дарують натхнення,
+            цікаві емоції та гарний настрій.
+        </p>
+        <div class="container">
+            <div class="box">
+                <h3>Конотопська відьма</h3>
+                <p><b>Г.Квітка-Основ'яненко</b></p>
+                <img src="https://static.yakaboo.ua/media/catalog/product/9/7/9789669425735.jpg">
+                <p> Весела та цікава повість про пригоди,
+            забобони та відьомські чари у Конотопі.
+               </p>
+            </div>
+            <div class="box">
+            <h3>Нічний цирк</h3>
+            <p><b>Ерін Морґенштерн</b></p>
+            <img src="https://images-na.ssl-images-amazon.com/images/I/91LSF7N3SCL.jpg">
+             <p>Магічний цирк відкривається лише вночі
+            та приховує багато таємниць.
+             </p>
+         </div>
+         <div class="box">
+            <h3>Усім хлопцям, яких я кохала</h3>
+            <p><b>Дженні Хан</b></p>
+            <img src="https://book-ye.com.ua/upload/iblock/8fa/8fa79cbe7f0f85f5f8d3fba92d7dba7f.jpg">
+            <p>Романтична історія про кохання,
+            дружбу та шкільне життя.
+           </p>
+         </div>
+        <div class="box">
+            <h3>Гаррі Поттер і філософський камінь</h3>
+            <p><b>Джоан Роулінг</b></p>
+            <img src="https://images-na.ssl-images-amazon.com/images/I/81YOuOGFCJL.jpg">
+            <p>Історія хлопчика-чарівника,
+            який дізнається про магічний світ.
+        </p>
+        </div>
+
+        <div class="box">
+            <h3>Маленький принц</h3>
+            <p><b>Антуан де Сент-Екзюпері</b></p>
+            <img src="https://images-na.ssl-images-amazon.com/images/I/71CE1FnA6UL.jpg">
+            <p>Зворушлива казка про дружбу,
+            любов та справжні цінності.
+         </p>
+         </div>
+
+    
+
+         <div class="box">
+            <h3>Гордість і упередження</h3>
+            <p><b>Джейн Остін</b></p>
+            <img src="https://images-na.ssl-images-amazon.com/images/I/91HHqVTAJQL.jpg">
+            <p>Класичний роман про кохання,
+            характер та людські стосунки.
+        </p>
+         </div>
+
+
+         <div class="box">
+            <h3>451° за Фаренгейтом</h3>
+            <p><b>Рей Бредбері</b></p>
+            <img src="https://images-na.ssl-images-amazon.com/images/I/71OFqSRFDgL.jpg">
+            <p>Фантастичний роман про світ,
+            де книги заборонені.
+        </p>
+        </div>
+
+        <div class="box">
+            <h3>Провина зірок</h3>
+            <p><b>Джон Грін</b></p>
+            <img src="https://images-na.ssl-images-amazon.com/images/I/817tHNcyAgL.jpg">
+            <p>Щира історія про кохання,
+            життя та силу людських почуттів.
+        </p>
+    </div>
+
+
+    <div class="box">
+        <h3>Тінь та кістка</h3>
+        <p><b>Лі Бардуго</b></p>
+        <img src="https://images-na.ssl-images-amazon.com/images/I/91b0C2YNSrL.jpg">
+        <p>Захопливе фентезі про магію,
+            темряву та боротьбу за світло.
+        </p>
+
+    </div>
+
+</div>
+
+    </div>
+    </header>
+
+
+
+        <footer>
+        <p>Створено ученицею 10-Б класу Богоніс Яною</p>
+        <p>&copy; 2026</p>
+    </footer>
+
+</body>
+</html>

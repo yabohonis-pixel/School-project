@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя Сторінка</title>
+    <a href="contacts.html"></a>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            margin: 0; 
+        }
+
+        header, footer {
+            background-color: lightyellow;
+            color: black;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: lightyellow;
+            border-bottom: 2px solid orange; 
+            min-height: 50px;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            overflow: hidden; 
+        }
+
+        nav li {
+            float: left;
+            width: 100px;
+        }
+
+        nav a {
+            display: block;
+            line-height: 4em;
+            color: lightblue;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        nav li a:hover {
+            color: black;
+            background-color: lightblue;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center; 
+            gap: 20px;                
+            padding: 40px 20px;
+            flex: 1;
+        }
+
+        .box {
+            border: blue;
+            flex: 1;                  
+            max-width: 450px; 
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+        }
+        h1, h3 {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Контакти</h1>
+        <p></p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html.url">Головна</a></li>
+            <li><a href="about.html.url">Про нас</a></li>
+            <li><a href="gallery.html.url">Галерея</a></li>
+            <li><a href="contacts.html.url" >Контакти</a></li>
+        </ul>
+        </nav>
+        <div class="container">
+            <h2>Чим займається ваша компанія/проєкт?
+Наш проєкт присвячений книгам та читанню. На сайті можна знайти цікаві книги, короткі описи творів та рекомендації для читачів. Ми хочемо популяризувати читання серед підлітків та дорослих.</h2>
+            <h2>Для кого створений сайт?
+Сайт створений для школярів, студентів і всіх людей, які люблять читати книги різних жанрів: пригоди, романтику, фентезі, класику та сучасну літературу.</h2>
+            <h2>Чому користувачам варто довіряти саме вам?
+Ми використовуємо перевірену інформацію про книги та авторів. Усі книги на сайті підібрані з любов’ю до літератури та мають короткі й зрозумілі описи</h2>
+            <h2>Контакти
+Email: books@gmail.com
+Instagram: @mybooks
+Телефон: +380 98 593 09 42</h2>
+<
+
+        </div>
+
+    
+
+    <footer>
+        <p>Створено ученицею 10-Б класу Богоніс Яною</p>
+        <p>&copy; 2026</p>
+    </footer>
+
+</body>
+</html>

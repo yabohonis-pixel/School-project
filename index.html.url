@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Моя Сторінка</title>
+    <a href="index.html"></a>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            margin: 0; 
+        }
+
+        header, footer {
+            background-color: lightyellow;
+            color: black;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            background-color: lightyellow;
+            border-bottom: 2px solid orange; 
+            min-height: 50px;
+        }
+
+        nav ul {
+            margin: 0;
+            padding: 0;
+            list-style: none;
+            overflow: hidden; 
+        }nav li {
+            float: left;
+            width: 100px;
+        }
+
+        nav a {
+            display: block;
+            line-height: 4em;
+            color: lightblue;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+        }
+
+        nav li a:hover {
+            color: black;
+            background-color: lightblue;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center; 
+            gap: 20px;                
+            padding: 40px 20px;
+            flex: 1;
+        }
+
+        .box {
+            border: blue;
+            flex: 1;                  
+            max-width: 450px; 
+            height: 350px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1, h3 {
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Головна</h1>
+        <p></p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html.url">Головна</a></li>
+            <li><a href="about.html.url">Про нас</a></li>
+            <li><a href="gallery.html.url">Галерея</a></li>
+            <li><a href="contacts.html.url">Контакти</a></li>
+        </ul>
+        </nav>
+    <style>
+        body{
+            background-color: lightyellow; 
+            margin: 0;
+            font-family: Arial, sans-serif;
+
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        header{
+            width: 80%;
+            background-color: lightblue; 
+
+            text-align: center;
+
+            padding: 30px 20px;
+
+            margin-top: 20px;
+
+            border-radius: 10px;
+        }
+
+        header h1{
+            color: #444;
+            margin: 0;
+        }
+
+        header p{
+            color: #555;
+            font-size: 13px;
+        }
+        .container{
+            width: 80%;
+
+            display: flex;
+
+            justify-content: space-between;
+
+            gap: 15px;
+
+            margin-top: 15px;
+        }
+        .box{
+            flex: 1;
+
+            background-color: lightpink; 
+
+            border-radius: 10px;
+
+            padding: 15px;
+
+            text-align: center;
+
+            min-height: 500px;
+        }
+        .box img{
+            width: 80%;
+            max-width: 220px;
+
+            border-radius: 10px;
+
+            margin-top: 10px;
+        }
+
+        .box h3{
+            color: #444;
+        } .box p{
+            color: #555;
+        }
+</style>
+</head>
+
+<body>
+
+    <!-- Шапка -->
+    <header>
+        <h1>Мої улюблені книги</h1>
+        <p>Книги, які дарують натхнення та гарний настрій 📚</p>
+    </header>
+    <div class="container">
+    </style>
+     <div class="box">
+         <p>Г.Квітка-Основ'яненко</p>
+         <h3>Конотопська відьма</h3>
+         <img src="https://static.yakaboo.ua/media/catalog/product/9/7/9789669425735.jpg"
+                 alt="Конотопська відьма">
+                 <p>Цікава гумористична повість про пригоди,
+                забобони та відьомські чари.
+                 </p>
+    </div>
+    <div class="box">
+        <p>Ерін Морґенштерн</p>
+        <h3>Нічний цирк</h3>
+        <img src="https://images-na.ssl-images-amazon.com/images/I/91LSF7N3SCL.jpg"
+                 alt="Нічний цирк">
+         <p>Магічний цирк відкривається лише вночі
+                та приховує багато таємниць.
+            </p>
+    </div>        
+      <div class="box">
+        <p>Дженні Хан</p>
+        <h3>Усім хлопцям, яких я кохала</h3>
+        <img src="https://book-ye.com.ua/upload/iblock/8fa/8fa79cbe7f0f85f5f8d3fba92d7dba7f.jpg"
+                 alt="Усім хлопцям яких я кохала">
+             <p>Легка та романтична історія про кохання,
+                дружбу та шкільне життя.
+            </p>
+    </div>
+
+
+    
+
+    <footer>
+        <p>Створено ученицею 10-Б класу Богоніс Яною</p>
+        <p>&copy; 2026</p>
+    </footer>
+
+</body>
+</html>
